@@ -1,0 +1,37 @@
+{
+    "name": "anton160687/php-xlsx-writer",
+    "description": "Dependency-free streaming XLSX writer for PHP. | Потоковая запись XLSX на чистом PHP без внешних зависимостей.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "xlsx",
+        "excel",
+        "spreadsheet",
+        "ooxml",
+        "export"
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-mbstring": "*",
+        "ext-zip": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Anton\\Xlsx\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Anton\\Xlsx\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
