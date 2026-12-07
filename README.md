@@ -43,6 +43,16 @@ post-process the file if you need real numeric cells.
 composer require anton160687/php-xlsx-writer
 ```
 
+Until the package is listed on Packagist, register the VCS repository first:
+
+```json
+{
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/anton160687/php-xlsx-writer" }
+    ]
+}
+```
+
 ### Usage
 
 ```php
@@ -163,6 +173,16 @@ Composer-зависимостей во время работы. Пакет OOXML
 
 ```bash
 composer require anton160687/php-xlsx-writer
+```
+
+Пока пакет не опубликован на Packagist, сначала подключите VCS-репозиторий:
+
+```json
+{
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/anton160687/php-xlsx-writer" }
+    ]
+}
 ```
 
 ### Использование
